@@ -1,0 +1,9 @@
+{
+    "author": ["jaffar21"],
+    "description": "Realistic football match simulator with all national teams, player stats, and live commentary.",
+    "install_msg": "Football Sim cog installed successfully! Use [p]simulate_match to start.",
+    "short": "Football Match Simulator",
+    "tags": ["football", "soccer", "simulation", "sports"],
+    "min_bot_version": "3.5.0",
+    "requirements": ["asyncpg"]
+}
